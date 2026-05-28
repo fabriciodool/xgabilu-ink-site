@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #080808;
+  --fg: #f0f0f0;
+  --accent: #d4b896;
+  --muted: #5a5a5a;
+  --border: #1e1e1e;
+  --card: #0d0d0d;
+}
+
+@theme inline {
+  --color-background: var(--bg);
+  --color-foreground: var(--fg);
+  --font-display: var(--font-display);
+  --font-body: var(--font-body);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--bg);
+  color: var(--fg);
+}
+
+::selection {
+  background: var(--fg);
+  color: var(--bg);
+}
+
+/* scrollbar */
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb { background: var(--border); }
+
+/* text outline effect for hero */
+.text-outline {
+  -webkit-text-stroke: 1.5px var(--fg);
+  color: transparent;
+}
+
+/* nav link hover helper */
+.nav-link:hover { color: var(--fg); }
+.btn-accent:hover { background: var(--accent); color: var(--bg); }
